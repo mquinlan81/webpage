@@ -1,0 +1,147 @@
+@font-face {
+  font-family: 'Raleway';
+  src: url('./fonts/raleway-v36-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('./fonts/lato-v24-latin-regular.woff2') format('woff2');
+}
+
+:root {
+  --pros-navy: #001f3f;
+  --light-navy: #1a3459;
+  --dark-navy: #001a33;
+  --sky-blue: #6ba0bf;
+  --light-sky-blue: #a9c8f0;
+  --dark-sky-blue: #598599;
+  --fairway-white: #f7f7f0;
+  --fairway-light-white: #f9f9f5;
+  --fairway-dark-white: #e9e9e1;
+  --alert-yellow: #fff176;
+  --alert-dark-yellow: #ffd740;
+  --alert-light-yellow: #ffdbf8;
+}
+
+body {
+  background-color: var(--fairway-white);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+}
+
+nav {
+  background-color: var(--fairway-light-white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.5rem;
+}
+
+.nav-logo {
+  margin: 1em;
+  height: 3.125rem;
+}
+
+nav button {
+  background-color: var(--light-sky-blue);
+  color: black;
+  border: none;
+  padding: 0.5em 1em;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1.125rem;
+  margin: 0.4em 0.2em;
+  cursor: pointer;
+  border-radius: 0.4em;
+  font-family: 'Raleway', sans-serif;
+}
+
+.header-alert {
+  background-color: var(--alert-yellow);
+  color: black;
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 1rem;
+  font-family: 'Raleway', sans-serif;
+  margin: 0;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--fairway-white);
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  align-items: center;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-logo {
+  margin: 10px;
+  height: 3rem;
+}
+
+.footer-btns {
+  display: flex;
+  flex-direction: column;
+}
+
+footer button {
+  background-color: var(--light-sky-blue);
+  color: black;
+  border: none;
+  padding: 5px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-family: 'Raleway', sans-serif;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.social-icon {
+  margin: 0 10px;
+  height: 2rem;
+}
+
+footer img {
+  fill: var(--light-sky-blue);
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.875rem;
+}
